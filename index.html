@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Palabra y Fe, un blog cristiano y espiritual para acercarnos a Dios a través de Su Palabra.">
+	<title>Palabra y Fe</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./style.css?v=3">
+	<script src="./script.js?v=3" defer></script>
+</head>
+<body>
+	<header class="site-header" id="inicio">
+		<nav class="nav container" aria-label="Navegación principal">
+			<a class="brand" href="#inicio" aria-label="Palabra y Fe, inicio"><span class="brand-star" aria-hidden="true">✦</span>PALABRA <em>Y</em> FE</a>
+			<button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+			<div class="nav-menu" id="main-menu">
+				<a href="#inicio">Inicio</a><a href="#versiculos">Versículos</a><a href="#reflexiones">Reflexiones</a><a href="#oracion">Oraciones</a><a href="#sobre">Sobre este espacio</a>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero" aria-labelledby="hero-title"><div class="hero-overlay"></div><div class="hero-content container reveal"><p class="hero-kicker">Un espacio para la vida interior</p><h1 id="hero-title">PALABRA <span>Y</span> FE</h1><p class="hero-subtitle">Un espacio para acercarnos a Dios a través de Su Palabra.</p><p class="hero-note">7 versículos <i></i> 7 reflexiones <i></i> 7 momentos de oración</p><a class="button button-light" href="#versiculos">COMENZAR <span aria-hidden="true">↗</span></a></div><a class="scroll-cue" href="#introduccion" aria-label="Bajar a la introducción"><span></span>Desplazar</a></section>
+
+		<section class="intro section container" id="introduccion"><div class="section-copy reveal"><p class="eyebrow">Bienvenido a este espacio</p><h2>UN MOMENTO PARA <em>DETENERNOS</em></h2><p>En medio de nuestras preocupaciones y ocupaciones diarias, también necesitamos un momento para detenernos, respirar y escuchar. Este espacio nace para acercarnos a la Palabra de Dios, reflexionar sobre ella y descubrir cómo su mensaje puede acompañarnos en nuestra vida.</p></div><div class="pillars"><article class="pillar reveal"><span class="pillar-icon" aria-hidden="true">◌</span><div><h3>PALABRA</h3><p>Escuchar el mensaje de Dios.</p></div></article><article class="pillar reveal"><span class="pillar-icon" aria-hidden="true">✧</span><div><h3>REFLEXIÓN</h3><p>Meditar en aquello que Su Palabra quiere decirnos.</p></div></article><article class="pillar reveal"><span class="pillar-icon" aria-hidden="true">⌁</span><div><h3>ORACIÓN</h3><p>Hablar con Dios desde el corazón.</p></div></article></div></section>
+
+		<section class="days-section section" id="versiculos"><div class="container"><div class="section-heading centered reveal"><p class="eyebrow">Siete lecturas para una semana</p><h2>7 DÍAS CON LA <em>PALABRA</em></h2><p>Selecciona un día y descubre un versículo, una reflexión, una oración y una pequeña enseñanza para llevar contigo.</p></div><div class="day-grid" role="list" aria-label="Siete días con la Palabra"><button class="day-card active reveal" data-day="0" type="button" role="listitem"><span>01</span><strong>Juan 3:16</strong><i>AMOR</i></button><button class="day-card reveal" data-day="1" type="button" role="listitem"><span>02</span><strong>Juan 8:12</strong><i>LUZ</i></button><button class="day-card reveal" data-day="2" type="button" role="listitem"><span>03</span><strong>Juan 14:6</strong><i>CAMINO</i></button><button class="day-card reveal" data-day="3" type="button" role="listitem"><span>04</span><strong>Juan 14:27</strong><i>PAZ</i></button><button class="day-card reveal" data-day="4" type="button" role="listitem"><span>05</span><strong>Juan 15:5</strong><i>PERMANECER</i></button><button class="day-card reveal" data-day="5" type="button" role="listitem"><span>06</span><strong>Juan 16:33</strong><i>ESPERANZA</i></button><button class="day-card reveal" data-day="6" type="button" role="listitem"><span>07</span><strong>Juan 11:25</strong><i>VIDA</i></button></div></div></section>
+
+		<section class="reading section" id="lectura" aria-live="polite"><div class="reading-card container reveal"><div class="reading-head"><p class="eyebrow">Lectura del día</p><span id="reading-day">DÍA 01</span><h2 id="reading-reference">JUAN 3:16</h2></div><div class="reading-content"><div class="content-block verse-block"><p class="label">VERSÍCULO</p><blockquote id="verse-text"></blockquote></div><div class="content-block"><p class="label">REFLEXIÓN</p><p id="reflection-text"></p></div><div class="content-block prayer-block"><p class="label">ORACIÓN</p><p id="prayer-text"></p></div><div class="content-block takeaway-block"><p class="label">PARA LLEVAR CONTIGO</p><p id="takeaway-text"></p></div></div></div><div class="reading-controls container"><button class="text-button" id="previous-day" type="button">← <span>ANTERIOR</span></button><div class="indicators" aria-label="Seleccionar día"><button type="button" data-indicator="0" aria-label="Día 1"></button><button type="button" data-indicator="1" aria-label="Día 2"></button><button type="button" data-indicator="2" aria-label="Día 3"></button><button type="button" data-indicator="3" aria-label="Día 4"></button><button type="button" data-indicator="4" aria-label="Día 5"></button><button type="button" data-indicator="5" aria-label="Día 6"></button><button type="button" data-indicator="6" aria-label="Día 7"></button></div><button class="text-button" id="next-day" type="button"><span>SIGUIENTE</span> →</button></div><div class="container back-wrap"><button class="back-button" id="back-to-days" type="button">VOLVER A LOS 7 DÍAS</button></div></section>
+
+		<section class="reflection section" id="reflexiones"><div class="container reflection-inner reveal"><p class="eyebrow">Una pausa para pensar</p><h2>PARA REFLEXIONAR</h2><p class="reflection-quote">A veces no necesitamos tener todas las respuestas. A veces solamente necesitamos detenernos, respirar y recordar en quién hemos puesto nuestra confianza.</p><p class="reflection-signature">Detente. Lee. Reflexiona. Ora.</p></div></section>
+		<section class="prayer section container" id="oracion"><div class="prayer-inner reveal"><div><p class="eyebrow">Un cierre en calma</p><h2>UN MOMENTO DE <em>ORACIÓN</em></h2><p>Puedes cerrar este momento con una oración sencilla. No necesitas palabras perfectas; solamente un corazón dispuesto a hablar con Dios.</p></div><p class="prayer-text">Señor, gracias por permitirme llegar hasta aquí. Gracias por tu amor, por tu paciencia y por acompañarme incluso en aquellos momentos en los que no puedo comprender lo que sucede. Ayúdame a confiar más en ti, a encontrar paz en medio de las dificultades y a recordar que nunca camino solo. Guía mis decisiones, fortalece mi corazón y ayúdame a vivir cada día con fe, esperanza y amor. Amén.</p></div></section>
+		<section class="about section container" id="sobre"><div class="about-inner reveal"><p class="eyebrow">Nuestra intención</p><h2>SOBRE ESTE ESPACIO</h2><p>Palabra y Fe es un pequeño espacio dedicado a compartir versículos de la Biblia, reflexiones y oraciones que puedan acompañarnos en diferentes momentos de nuestra vida. La intención es crear un lugar tranquilo donde podamos detenernos unos minutos, reflexionar y acercarnos un poco más a Dios.</p></div></section>
+	</main>
+
+	<footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-star" aria-hidden="true">✦</span>PALABRA <em>Y</em> FE</a><p>Un momento para acercarnos a Dios a través de Su Palabra.</p><nav aria-label="Navegación del pie de página"><a href="#inicio">Inicio</a><a href="#versiculos">Versículos</a><a href="#reflexiones">Reflexiones</a><a href="#oracion">Oraciones</a><a href="#sobre">Sobre este espacio</a></nav><small>© 2026 Palabra y Fe</small></div></footer>
+</body>
+</html>s
